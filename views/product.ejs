@@ -1,0 +1,40 @@
+<%- include('partials/head', { title }) %>
+<%- include('partials/header') %>
+
+<main class="content-card product-page">
+  <h2>Название товара: <%= product.title %></h2>
+
+  <h3>Описание товара</h3>
+  <a href="<%= product.fullImage %>" target="_blank" rel="noopener">
+    <img src="<%= product.fullImage %>" alt="<%= product.title %>" class="product-image">
+  </a>
+  <p><%= product.short %></p>
+
+  <h3>Характеристики товара</h3>
+  <p><%= product.characteristics %></p>
+
+  <h4>Внешний вид и особенности</h4>
+  <p><%= product.appearance %></p>
+
+  <h3>Подробное описание товара</h3>
+  <p><%= product.details %></p>
+
+  <% if (product.slug === 'cement') { %>
+    <ol class="product-meta-list">
+      <% product.detailsList.forEach((item) => { %>
+        <li><%= item %></li>
+      <% }) %>
+    </ol>
+  <% } else { %>
+    <ul class="product-meta-list">
+      <% product.detailsList.forEach((item) => { %>
+        <li><%= item %></li>
+      <% }) %>
+    </ul>
+  <% } %>
+
+  <hr class="separator">
+  <p>© Все права защищены</p>
+</main>
+
+<%- include('partials/footer') %>

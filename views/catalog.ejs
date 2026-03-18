@@ -1,0 +1,30 @@
+<%- include('partials/head', { title }) %>
+<%- include('partials/header') %>
+
+<main class="content-card">
+  <h2>Каталог</h2>
+  <p>Выберите нужную категорию и перейдите в карточку товара.</p>
+
+  <div class="catalog-grid">
+    <% products.forEach((product) => { %>
+      <article id="<%= product.slug %>" class="product-card">
+        <img src="<%= product.thumbImage %>" alt="Миниатюра: <%= product.title %>">
+        <h3><%= product.title %></h3>
+        <p><%= product.short %></p>
+        <a class="card-link" href="/product/<%= product.slug %>">Перейти к подробному описанию</a>
+      </article>
+    <% }) %>
+  </div>
+
+  <section class="map-area section-block">
+    <h3>Карта изображений (image map)</h3>
+    <p>Нажмите на область нужной полки, чтобы перейти к товару.</p>
+    <img src="/images/store-map.svg" alt="Схема отдела материалов" usemap="#product-map" class="store-map">
+    <map name="product-map">
+      <area shape="rect" coords="20,45,180,250" href="/product/cement" alt="Полка с цементом">
+      <area shape="rect" coords="220,45,380,250" href="/product/paint" alt="Полка с краской">
+    </map>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

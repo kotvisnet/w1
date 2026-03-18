@@ -1,0 +1,90 @@
+<%- include('partials/head', { title }) %>
+<%- include('partials/header') %>
+
+<main class="layout-grid">
+  <aside class="sidebar">
+    <h2>Быстрые ссылки</h2>
+    <ul>
+      <li><a class="text-link" href="/catalog#cement">Цемент и смеси</a></li>
+      <li><a class="text-link" href="/catalog#paint">Краски и эмали</a></li>
+      <li><a class="text-link" href="/product/cement">Товар: Цемент М500</a></li>
+      <li><a class="text-link" href="/product/paint">Товар: Краска фасадная</a></li>
+      <li><a class="text-link" href="/contacts#guest">Гостевая страница</a></li>
+    </ul>
+
+    <h3>Скачать прайс</h3>
+    <p><a class="text-link" href="/files/price-list.txt" download>Скачать прайс-лист (.txt)</a></p>
+  </aside>
+
+  <section class="content-card">
+    <div class="hero">
+      <h2>Добро пожаловать в «Добрострой»</h2>
+      <p>
+        Надежные строительно-отделочные материалы для дома, офиса и коммерческих объектов.
+        Доставка в день заказа и помощь консультанта в подборе материалов.
+      </p>
+      <ul class="quick-stats">
+        <li>Более 1200 позиций в каталоге</li>
+        <li>Доставка по городу от 2 часов</li>
+        <li>Скидки для бригад и постоянных клиентов</li>
+      </ul>
+    </div>
+
+    <article id="about" class="section-block">
+      <h3>О нас</h3>
+      <p>
+        «Добрострой» — специализированный магазин строительно-отделочных материалов.
+        Предлагаем сертифицированные товары, консультации и честные цены.
+      </p>
+    </article>
+
+    <article id="history" class="section-block">
+      <h3>История фирмы</h3>
+      <p>
+        Компания открылась в <strong>2014 году</strong> как небольшой отдел сухих смесей,
+        а сегодня это полноценный магазин с онлайн-каталогом и доставкой.
+      </p>
+    </article>
+
+    <article id="staff" class="section-block">
+      <h3>Сотрудники</h3>
+      <table>
+        <caption>Ключевые сотрудники компании</caption>
+        <thead>
+          <tr>
+            <th>Должность</th>
+            <th>ФИО</th>
+            <th>Опыт</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Директор</td>
+            <td>Иванова Марина Петровна</td>
+            <td>12 лет</td>
+          </tr>
+          <tr>
+            <td>Руководитель склада</td>
+            <td>Сидоров Андрей Валерьевич</td>
+            <td>9 лет</td>
+          </tr>
+          <tr>
+            <td>Старший консультант</td>
+            <td>Беляев Олег Сергеевич</td>
+            <td>7 лет</td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+
+    <section class="promo-frame section-block">
+      <h3>Web-компонент: промо-блок в iframe</h3>
+      <iframe src="/promo" title="Промо акции Добрострой"></iframe>
+    </section>
+
+    <p><a class="text-link" href="#top">Вернуться к началу страницы</a></p>
+    <p>Партнёрский сайт: <a class="text-link" href="https://www.knauf.ru" target="_blank" rel="noopener">knauf.ru</a>.</p>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

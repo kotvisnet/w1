@@ -1,0 +1,22 @@
+{
+  "name": "dobrostroy-site",
+  "version": "1.0.0",
+  "description": "Учебный сайт-визитка магазина строительно-отделочных материалов Добрострой на Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "ejs",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}
