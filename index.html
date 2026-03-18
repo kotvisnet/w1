@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Добрострой — магазин строительно-отделочных материалов. О нас, история фирмы и сотрудники.">
+  <title>Добрострой — Главная</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="logo-block">
+      <img src="images/logo.svg" alt="Логотип Добрострой" class="logo">
+      <div>
+        <h1>Добрострой</h1>
+        <p class="subtitle">Материалы для ремонта и строительства с доставкой по городу</p>
+      </div>
+    </div>
+
+    <div class="auth-widget" aria-label="Форма входа">
+      <label>
+        Логин:
+        <input type="text" placeholder="Ваш логин">
+      </label>
+      <label>
+        Пароль:
+        <input type="password" placeholder="••••••">
+      </label>
+      <button type="button">Войти</button>
+    </div>
+  </header>
+
+  <hr>
+
+  <nav class="main-nav" aria-label="Основное меню">
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="catalog.html">Каталог</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#history">История фирмы</a></li>
+      <li><a href="#staff">Сотрудники</a></li>
+    </ul>
+  </nav>
+
+  <main class="layout-grid">
+    <aside class="sidebar">
+      <h2>Быстрые ссылки</h2>
+      <ul>
+        <li><a href="catalog.html#cement">Цемент и смеси</a></li>
+        <li><a href="catalog.html#paint">Краски и эмали</a></li>
+        <li><a href="product-cement.html">Товар: Цемент М500</a></li>
+        <li><a href="product-paint.html">Товар: Краска фасадная</a></li>
+        <li><a href="contacts.html#guest">Гостевая страница</a></li>
+      </ul>
+
+      <h3>Скачать прайс</h3>
+      <p><a href="files/price-list.txt" download>Скачать прайс-лист (.txt)</a></p>
+    </aside>
+
+    <section class="content-card">
+      <h2>Добро пожаловать в «Добрострой»</h2>
+      <p>
+        Мы помогаем частным мастерам и строительным бригадам быстро найти нужные материалы: от сухих смесей
+        до финишных отделочных покрытий. В каталоге представлены товары для чернового и чистового ремонта.
+      </p>
+
+      <article id="about">
+        <h3>О нас</h3>
+        <p>
+          «Добрострой» — специализированный магазин строительно-отделочных материалов. Мы предлагаем
+          сертифицированные товары, консультации и честные цены. Для постоянных клиентов действует накопительная
+          система скидок.
+        </p>
+      </article>
+
+      <article id="history">
+        <h3>История фирмы</h3>
+        <p>
+          Компания открылась в <strong>2014 году</strong> как небольшой отдел сухих смесей. Сегодня «Добрострой» —
+          это полноценный магазин с онлайн-каталогом, собственной службой доставки и партнерской программой для
+          ремонтных компаний.
+        </p>
+      </article>
+
+      <article id="staff">
+        <h3>Сотрудники</h3>
+        <table>
+          <caption>Ключевые сотрудники компании</caption>
+          <thead>
+            <tr>
+              <th>Должность</th>
+              <th>ФИО</th>
+              <th>Опыт</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Директор</td>
+              <td>Иванова Марина Петровна</td>
+              <td>12 лет</td>
+            </tr>
+            <tr>
+              <td>Руководитель склада</td>
+              <td>Сидоров Андрей Валерьевич</td>
+              <td>9 лет</td>
+            </tr>
+            <tr>
+              <td>Старший консультант</td>
+              <td>Беляев Олег Сергеевич</td>
+              <td>7 лет</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <section class="promo-frame">
+        <h3>Web-компонент: промо-блок в iframe</h3>
+        <iframe src="promo.html" title="Промо акции Добрострой"></iframe>
+      </section>
+
+      <p class="back-top"><a href="#top">Вернуться к началу страницы</a></p>
+      <p>Также посетите наш партнёрский портал: <a href="https://www.knauf.ru" target="_blank" rel="noopener">knauf.ru</a>.</p>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>© Все права защищены</p>
+  </footer>
+</body>
+</html>
