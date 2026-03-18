@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" fill="none">
+  <rect width="520" height="320" fill="#f3f0ea"/>
+  <rect x="150" y="45" width="220" height="230" rx="14" fill="#dfd7ca" stroke="#8d8377" stroke-width="3"/>
+  <text x="260" y="140" font-family="Arial" font-size="44" text-anchor="middle" fill="#5f5548">M500</text>
+  <text x="260" y="185" font-family="Arial" font-size="28" text-anchor="middle" fill="#5f5548">ЦЕМЕНТ</text>
+  <text x="260" y="226" font-family="Arial" font-size="20" text-anchor="middle" fill="#5f5548">50 кг</text>
+</svg>
