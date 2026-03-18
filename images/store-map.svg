@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" fill="none">
+  <rect width="420" height="280" fill="#f8f8f8"/>
+  <rect x="20" y="45" width="160" height="205" rx="8" fill="#ddd4c5" stroke="#7f7568"/>
+  <rect x="220" y="45" width="160" height="205" rx="8" fill="#cedaf8" stroke="#6b7ea8"/>
+  <text x="100" y="150" font-family="Arial" font-size="20" text-anchor="middle" fill="#544c42">ЦЕМЕНТ</text>
+  <text x="300" y="150" font-family="Arial" font-size="20" text-anchor="middle" fill="#2b3e69">КРАСКА</text>
+  <text x="210" y="26" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">Схема отдела</text>
+</svg>

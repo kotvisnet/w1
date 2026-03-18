@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог товаров магазина Добрострой.">
+  <title>Добрострой — Каталог</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="logo-block">
+      <img src="images/logo.svg" alt="Логотип Добрострой" class="logo">
+      <div>
+        <h1>Добрострой</h1>
+        <p class="subtitle">Каталог строительно-отделочных материалов</p>
+      </div>
+    </div>
+  </header>
+
+  <hr>
+
+  <nav class="main-nav" aria-label="Основное меню">
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="catalog.html">Каталог</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main class="content-card">
+    <h2>Каталог</h2>
+
+    <div class="catalog-grid">
+      <article id="cement" class="product-card">
+        <img src="images/cement-thumb.svg" alt="Миниатюра цемента М500">
+        <h3>Цемент «Монолит М500»</h3>
+        <p>Для фундамента, стяжек и кладочных работ.</p>
+        <a href="product-cement.html">Перейти к подробному описанию</a>
+      </article>
+
+      <article id="paint" class="product-card">
+        <img src="images/paint-thumb.svg" alt="Миниатюра фасадной краски">
+        <h3>Краска фасадная акриловая</h3>
+        <p>Устойчива к осадкам и перепадам температур.</p>
+        <a href="product-paint.html">Перейти к подробному описанию</a>
+      </article>
+    </div>
+
+    <section class="map-area">
+      <h3>Карта изображений (image map)</h3>
+      <p>Нажмите на область нужной полки, чтобы перейти к товару.</p>
+      <img src="images/store-map.svg" alt="Схема отдела материалов" usemap="#product-map" class="store-map">
+      <map name="product-map">
+        <area shape="rect" coords="20,45,180,250" href="product-cement.html" alt="Полка с цементом">
+        <area shape="rect" coords="220,45,380,250" href="product-paint.html" alt="Полка с краской">
+      </map>
+    </section>
+
+    <p><a href="#top">Наверх</a></p>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>© Все права защищены</p>
+  </footer>
+</body>
+</html>
